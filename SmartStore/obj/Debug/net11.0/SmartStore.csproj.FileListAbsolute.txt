@@ -1,0 +1,16 @@
+C:\Users\mnme0\Documents\C#\Projects\SmartStore\obj\Debug\net11.0\SmartStore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mnme0\Documents\C#\Projects\SmartStore\obj\Debug\net11.0\SmartStore.AssemblyInfoInputs.cache
+C:\Users\mnme0\Documents\C#\Projects\SmartStore\obj\Debug\net11.0\SmartStore.AssemblyInfo.cs
+C:\Users\mnme0\Documents\C#\Projects\SmartStore\obj\Debug\net11.0\SmartStore.csproj.CoreCompileInputs.cache
+C:\Users\mnme0\Documents\C#\Projects\SmartStore\bin\Debug\net11.0\SmartStore.exe
+C:\Users\mnme0\Documents\C#\Projects\SmartStore\bin\Debug\net11.0\SmartStore.deps.json
+C:\Users\mnme0\Documents\C#\Projects\SmartStore\bin\Debug\net11.0\SmartStore.runtimeconfig.json
+C:\Users\mnme0\Documents\C#\Projects\SmartStore\bin\Debug\net11.0\SmartStore.runtimeconfig.dev.json
+C:\Users\mnme0\Documents\C#\Projects\SmartStore\bin\Debug\net11.0\SmartStore.dll
+C:\Users\mnme0\Documents\C#\Projects\SmartStore\bin\Debug\net11.0\SmartStore.pdb
+C:\Users\mnme0\Documents\C#\Projects\SmartStore\obj\Debug\net11.0\SmartStore.dll
+C:\Users\mnme0\Documents\C#\Projects\SmartStore\obj\Debug\net11.0\refint\SmartStore.dll
+C:\Users\mnme0\Documents\C#\Projects\SmartStore\obj\Debug\net11.0\SmartStore.pdb
+C:\Users\mnme0\Documents\C#\Projects\SmartStore\obj\Debug\net11.0\SmartStore.genruntimeconfig.cache
+C:\Users\mnme0\Documents\C#\Projects\SmartStore\obj\Debug\net11.0\ref\SmartStore.dll
+C:\Users\mnme0\Documents\C#\Projects\SmartStore\obj\Debug\net11.0\SmartStore.csproj.Up2Date
